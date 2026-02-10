@@ -1,0 +1,5 @@
+*.env
+./dist
+/nodemodules
+.env
+.env.*
